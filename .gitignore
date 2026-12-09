@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ML datasets, checkpoints, and artifacts
+data/
+artifacts/
+checkpoints/
+wandb/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+
+# OS junk files
+.DS_Store
+Thumbs.db
