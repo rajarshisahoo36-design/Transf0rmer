@@ -321,4 +321,4 @@ if __name__ == "__main__":
     logging.basicConfig(level=logging.INFO, format="%(levelname)s | %(message)s")
     _run_offline_unit_tests()
     logger.info("Offline unit tests passed (7/7).")
-    _run_integration_smoke_test()
+    _run_integration_smoke_test() 
